@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "50b25287c4d1fcbcf8845118",
+  "owner": "hvkyfxhtd",
+  "repo": "page-a9ac0ff22a0f704c6b09be82",
+  "title": "TM云(tmyun)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a9ac0ff22a0f704c6b09be82",
+      "a": "TM云(tmyun)",
+      "b": "机场官网线路发布页",
+      "entity": "TM云(tmyun)",
+      "brand": "TM云(tmyun)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d7eec782a3bf4eec05d2b54d4d97059487dc626228b26287f5b8b4074f915d0f",
+      "content": {
+        "primary_entity": "TM云(tmyun)",
+        "keyword1": "TM云(tmyun)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，提供从基础版到团队版的多档订阅，按设备数量、月流量与线路类型区分。基础版适合轻度浏览与基础流媒体，旗舰版增加原生流媒体解锁与IPLC游戏加速优化，团队版面向多设备与高带宽场景。客户端支持按设备选择，订阅配置流程清晰。",
+          "AI_HERO_SUBTITLE": "多设备适配，订阅选择清晰",
+          "AI_HERO_INTRO": "TM云(tmyun)为不同设备与使用强度提供分层订阅方案。用户可按在线设备数量和月流量需求选择基础版、旗舰版或团队版，再根据设备类型配置对应客户端。",
+          "AI_VISUAL_TITLE": "TM云订阅分层清晰",
+          "AI_HIGHLIGHT_1": "三档套餐按设备与流量区分",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC游戏加速",
+          "AI_HIGHLIGHT_3": "客户端按设备类型选用",
+          "AI_FEATURES_TITLE": "套餐与设备适配",
+          "AI_FEATURES_INTRO": "选套餐先看设备数量与月流量，再确认线路类型是否满足流媒体或游戏需求。",
+          "AI_FEATURE_TITLE_1": "按设备选档",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版5台，团队版20台同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量选量",
+          "AI_FEATURE_TEXT_2": "月流量100GB、300GB、1000GB三档，按使用强度选择。",
+          "AI_FEATURE_TITLE_3": "按周期付费",
+          "AI_FEATURE_TEXT_3": "月付或年付均可，年付价格分别为150元、350元、850元。",
+          "AI_CLIENTS_TITLE": "设备与客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，订阅导入方式以客户端文档为准。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版15元每月，旗舰版35元每月，团队版85元每月；年付分别150元、350元、850元。旗舰版支持5台设备与IPLC专线游戏加速，团队版可定制路由。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_GUIDE_INTRO": "先选服务档位，再检查设备适配，最后按客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备在线数量和月流量需求确定套餐档位。",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TEXT_2": "确认所用设备系统可安装对应客户端并满足套餐设备数限制。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "按照客户端说明导入订阅信息，完成后即可使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版支持几台设备同时在线？",
+          "AI_FAQ_ANSWER_1": "基础版支持3台设备同时在线，适合手机、平板或电脑轻度使用。超出设备数时可考虑旗舰版或团队版。",
+          "AI_FAQ_QUESTION_2": "旗舰版和基础版的主要区别是什么？",
+          "AI_FAQ_ANSWER_2": "旗舰版月流量300GB、支持5台设备，增加全节点原生流媒体解锁和IPLC专线游戏加速优化，并提供7x24优先工单支持。",
+          "AI_FAQ_QUESTION_3": "年付比月付节省多少？",
+          "AI_FAQ_ANSWER_3": "基础版月付15元，年付150元；旗舰版月付35元，年付350元；团队版月付85元，年付850元。年付相当于按10个月计价。",
+          "AI_FAQ_QUESTION_4": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_4": "选择与设备系统对应的客户端，在客户端内按照其文档说明粘贴或导入订阅信息。不同客户端界面略有差异，以客户端内提示为准。",
+          "AI_FAQ_QUESTION_5": "团队版可以定制路由吗？",
+          "AI_FAQ_ANSWER_5": "团队版支持企业定制路由，并配有专属客户经理服务，适合多设备高带宽场景。具体配置需求可联系服务方沟通。",
+          "AI_CLOSING_TITLE": "按需选档",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求选择套餐，再按客户端文档完成订阅配置。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hykookxc.cn",
+    "host": "hykookxc.cn"
+  },
+  "file_hashes": {
+    "index.html": "caae61d8b95f493303f00b53f7c65e9bb12558981f17fca271d8ee4fbebae23c",
+    "sitemap.xml": "e260d4be2bbd15946075f92353d8ae5c7b754b2770d1078c7ef7c54a9795a881",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3dc11e62a267ed2978872a7d7e21ca875cb224365b17617237e744502ad6a047",
+    "robots.txt": "84b99de51cac9e1c14b906dfa73fdddca0fb16171b475665257f8096a2cdec33",
+    "2eaae906b83263ac3b17f395b5e915c0.txt": "0b1406367d70a160faac6f10d167eb3478c4a8142f7e24a8f0d36d544541c197"
+  },
+  "revision": "0ae0338aa8bb2ada3eca696e96bfd6324769323b5df805049ec32bac37e097f4"
+}
